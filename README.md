@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Hyobin Tak (탁효빈)
 
-<!--
-**thbkr/thbkr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Digital hardware designer and EE undergraduate at Yonsei University, Seoul.
+I work from RTL to GDS, and right now on diagnosing why timing fails in open-source flows (OpenROAD, ORFS, open PDKs).
 
-Here are some ideas to get you started:
+- Site and projects: [hyobintak.dev](https://hyobintak.dev)
+- Student team: [Yonsei PPA Lab](https://yonsei-ppa-lab.github.io/) ([GitHub](https://github.com/Yonsei-PPA-Lab))
+- Interests: RTL design, AI accelerators, low-power design, physical implementation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Open source**
+- OpenROAD: reported a repair_timing crash on routed databases ([#12514](https://github.com/The-OpenROAD-Project/OpenROAD/issues/12514))
+
+Contact: contact@hyobintak.dev
